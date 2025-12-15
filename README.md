@@ -1,4 +1,4 @@
-# 🤖 COE538 Robot Guidance Challenge — eebot Maze Navigation (HCS12 Assembly)
+# 🤖  Robot Guidance Challenge — eebot Maze Navigation (HCS12 Assembly)
 
 This project implements a complete **maze navigation system** for the **eebot mobile robot** using **HCS12 Assembly**. The robot follows a taped guidance line through curves and S-turns, detects and handles **L-turns and T-junctions**, responds to **dead ends via bumper switches**, performs a **180° recovery turn**, and uses a **state-machine architecture** with modular subroutines for reliable real-world navigation. :contentReference[oaicite:0]{index=0}
 
